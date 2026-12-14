@@ -1,13 +1,18 @@
 {
-  "appName": "تطبيق تجربة",
-  "accent": "#7C4DFF",
+  "appName": "اختبار العزل",
+  "accent": "#43A047",
   "logo": null,
   "modules": [
-    {"id": "login", "title": "تسجيل الدخول", "icon": "🔐"},
-    {"id": "chat", "title": "شات", "icon": "💬"},
-    {"id": "gallery", "title": "المعرض", "icon": "🖼️"},
-    {"id": "notifications", "title": "إشعارات", "icon": "🔔"},
-    {"id": "profile", "title": "الملف", "icon": "👤"}
+    {
+      "id": "login",
+      "title": "تسجيل الدخول",
+      "icon": "🔐"
+    },
+    {
+      "id": "broken-demo",
+      "title": "موديول متعمد عطله",
+      "icon": "🧪"
+    }
   ],
   "settings": {}
 }
